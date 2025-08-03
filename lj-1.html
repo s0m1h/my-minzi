@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- 引入字体（可选，若有特殊字体需求） -->
+  <style>
+    /* 重置默认样式 */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "微软雅黑", sans-serif;
+      background: url("../img/bj.jpg"); 
+      /* 替换成实际背景图链接，实现类似图中二次元风格背景 */
+      color: #333;
+    }
+
+    .profile-container {
+      width: 375px; 
+      /* 模拟手机宽度，可根据需求调整 */
+      margin: 20px auto;
+      background-color: rgba(255, 255, 255, 0.8); 
+      /* 半透明白底，让内容更清晰 */
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .header {
+      position: relative;
+      text-align: center;
+      padding-top: 20px;
+    }
+
+    .header img.bg-img {
+      width: 100%;
+      display: block;
+    }
+
+    .avatar {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      border: 3px solid #fff;
+      position: absolute;
+      bottom: -40px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .nickname {
+      margin-top: 50px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .tagline {
+      font-size: 14px;
+      color: #666;
+      margin: 5px 0 20px;
+    }
+
+    .section {
+      padding: 15px;
+      border-bottom: 1px solid #eee;
+    }
+
+    .section-title {
+      font-size: 16px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .section p {
+      line-height: 1.6;
+    }
+
+    .tp-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tp-list img {
+      width: 120px;
+      height: auto;
+      border-radius: 6px;
+    }
+  </style>
+  <title>个人主页</title>
+</head>
+
+<body>
+  <div class="profile-container">
+    <!-- 头部区域：背景图、头像、昵称等 -->
+    <div class="header">
+      <!-- 替换成实际背景图 -->
+      <img src="../img/wstp3.png" alt="header bg" class="bg-img"> 
+      <!-- 替换成实际头像 -->
+      <img src="../img/tx.jpg" alt="avatar" class="avatar"> 
+      <div class="nickname">1%</div>
+      <div class="tagline"><br><br></div>
+    </div>
+
+    <!-- 关于ME部分 -->
+    <div class="section">
+      <div class="section-title">关于ME</div>
+      <p><strong>漫画</strong></p >
+      <p>bl漫 《backlight》《和平主义》等</p >
+      <p>bg漫 暂无（因为都去看bl了</p >
+      <p><strong>Top</strong></p >
+      <p>暂无</p >
+    </div>
+
+    <!-- 音乐等内容部分 -->
+    <div class="section">
+      <div class="section-title">音乐・综合・动画</div>
+      <p><strong></strong></p >
+      <p>《we don't talk anymore》《光死去的夏天》</p >
+      <p><strong>明星</strong></p >
+      <p>对内🐟没有好感但喜欢吃瓜（喜欢吃瓜的可以找我</p >
+    </div>
+
+    <!-- 个人信息部分 -->
+    <div class="section">
+      <p><strong>CN</strong> 鹿九</p >
+      <p><strong>擅长</strong> 寻找软件和网站 (bushi)</p >
+      <p><strong>坐标</strong> 重庆</p >
+      <p><strong>日常</strong> 睡觉 找东西 吃东西</p >
+      <p><strong>生日</strong> 0626</p >
+      <p><strong>性格</strong> 好相处 </p >
+    </div>
+
+    <!-- 游戏部分 -->
+    <div class="section">
+      <div class="section-title">游戏</div>
+      <p>燕云   the coffin of andy and leyley</p >
+      <p><strong></strong></p >
+    </div>
+
+    <!-- 喜欢的美食部分 -->
+    <div class="section">
+      <div class="section-title">喜欢的美食</div>
+      <p>糖醋排骨</p >
+      <p><strong></strong></p >
+      <p><strong></strong></p >
+      <div class="tp-list">
+        <!-- 替换成实际图片 -->
+        <img src="../img/wstp2.jpg" alt="tp1"> 
+        <img src="../img/wstp.jpg" alt="tp2"> 
+      </div>
+    </div>
+
+    <!-- 加我扩列提示（可根据实际交互需求，做成按钮等） -->
+    <div class="section" style="text-align: center;">
+      <p>加我扩列~</p >
+    </div>
+  </div>
+</body>
+
+</html>
